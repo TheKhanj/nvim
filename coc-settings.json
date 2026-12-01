@@ -1,14 +1,5 @@
 {
   "languageserver": {
-    "hare": {
-      "filetypes": [
-        "hare"
-      ],
-      "args": [
-        "-S"
-      ],
-      "command": "hare-lsp"
-    },
     "c3": {
       "filetypes": [
         "c3"
@@ -92,6 +83,7 @@
   "inlayHint.enable": false,
   "coc.preferences.useQuickfixForLocations": true,
   "json.schemaDownload.trustedDomains": {
-    "https://raw.githubusercontent.com": true
+    "https://raw.githubusercontent.com": true,
+    "https://www.schemastore.org": true
   }
 }
